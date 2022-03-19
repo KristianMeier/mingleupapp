@@ -74,12 +74,6 @@ const styles = StyleSheet.create({
     alignItems: "center",
     marginBottom: Platform.OS == "android" ? 50 : 30,
   },
-  containerTable: {
-    flex: 1,
-    padding: 16,
-    paddingTop: 100,
-    backgroundColor: "#fff",
-  },
   head: {
     height: 40,
     backgroundColor: "gainsboro",

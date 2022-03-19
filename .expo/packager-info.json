@@ -1,10 +1,10 @@
 {
   "devToolsPort": 19002,
-  "expoServerPort": null,
+  "expoServerPort": 19000,
   "packagerPort": 19000,
-  "expoServerNgrokUrl": "https://b7-x6d.anonymous.customtabbar-main.exp.direct",
-  "packagerNgrokUrl": "https://b7-x6d.anonymous.customtabbar-main.exp.direct",
-  "ngrokPid": 11012,
+  "expoServerNgrokUrl": "https://b7-x6d.kristianmeier.mingleupapp.exp.direct",
+  "packagerNgrokUrl": "https://b7-x6d.kristianmeier.mingleupapp.exp.direct",
+  "ngrokPid": 14560,
   "packagerPid": null,
   "webpackServerPort": null
 }

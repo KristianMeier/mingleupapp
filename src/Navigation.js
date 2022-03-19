@@ -1,21 +1,19 @@
-// https://github.com/ReactiveKoding/customtabbar
-
 import React, { useRef } from "react";
 import { Animated, View } from "react-native";
 import "react-native-gesture-handler";
 import { NavigationContainer } from "@react-navigation/native";
 import { createBottomTabNavigator } from "@react-navigation/bottom-tabs";
 import { FontAwesome5 } from "@expo/vector-icons";
-import { HomeScreen } from "../Screens/HomeScreen";
-import { RunningScreen } from "../Screens/RunningScreen";
-import { BikingScreen } from "../Screens/BikingScreen";
-import { SwimmingScreen } from "../Screens/SwimmingScreen";
-import styles, { getWidth } from "../../assets/styles";
-import { ButtonView } from "../Components/ButtonComponent.js";
+import { HomeScreen } from "./Screens/HomeScreen";
+import { RunningScreen } from "./Screens/RunningScreen";
+import { BikingScreen } from "./Screens/BikingScreen";
+import { SwimmingScreen } from "./Screens/SwimmingScreen";
+import styles, { getWidth } from "../assets/styles";
+import { MiddleButtonAlert } from "./Components/AlertFunction"
 
 const Tab = createBottomTabNavigator();
 
-export function AllTabs() {
+export function Navigation() {
   const tabOffsetValue = useRef(new Animated.Value(0)).current;
 
   return (
@@ -33,7 +31,7 @@ export function AllTabs() {
             tabBarIcon: ({ focused }) => (
               <View style={styles.icon}>
                 <FontAwesome5
-                  name="home"
+                  name="sign-in-alt"
                   size={20}
                   color={focused ? "red" : "gray"}
                 />
@@ -57,7 +55,7 @@ export function AllTabs() {
             tabBarIcon: ({ focused }) => (
               <View style={styles.icon}>
                 <FontAwesome5
-                  name="running"
+                  name="list-ul"
                   size={20}
                   color={focused ? "red" : "gray"}
                 />
@@ -78,7 +76,7 @@ export function AllTabs() {
           name={"ActionButton"}
           component={""}
           options={{
-            tabBarIcon: () => <ButtonView />,
+            tabBarIcon: () => <MiddleButtonAlert />,
           }}
         ></Tab.Screen>
 
@@ -89,7 +87,7 @@ export function AllTabs() {
             tabBarIcon: ({ focused }) => (
               <View style={styles.icon}>
                 <FontAwesome5
-                  name="biking"
+                  name="glass-cheers"
                   size={20}
                   color={focused ? "red" : "gray"}
                 />
@@ -113,7 +111,7 @@ export function AllTabs() {
             tabBarIcon: ({ focused }) => (
               <View style={styles.icon}>
                 <FontAwesome5
-                  name="swimmer"
+                  name="home"
                   size={20}
                   color={focused ? "red" : "gray"}
                 />
