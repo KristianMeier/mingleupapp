@@ -5,7 +5,7 @@ export function SwimmingScreen() {
 
   return (
     <Tricomponent 
-    sourceProp={require("../../assets/pic4.jpg")}
+      sourceProp={require("../../assets/pic4.jpg")}
     />
   );
 }
